@@ -1,0 +1,5 @@
+# Run disk usage logger every hour
+0 * * * * /usr/local/bin/disk_usage.sh
+
+# Run cleanup every day at midnight
+0 0 * * * /usr/local/bin/cleanup.sh
